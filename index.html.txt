@@ -24,7 +24,7 @@
     const token = Date.now().toString(36) + Math.random().toString(36).slice(2,10);
 
     // URL del Apps Script (tu web app URL)
-    const scriptURL = "https://script.google.com/macros/s/AKfycbzbEAE07x4ymRxs1GzmrGE3kmf3ISFdBE_O0XQNAgBofsMVnFusDWX-hcI6-LXJ688P/exec";
+    const scriptURL = "https://script.google.com/macros/s/AKfycbwFRX52RhuhzmfVPZEkWdHzwSB3vLatSoOPmzwSfL3iyTKTYCYL3jVMVJnjWEJrE7l3/exec";
 
     const final = scriptURL + "?token=" + encodeURIComponent(token);
     document.getElementById('manualLink').href = final;
@@ -32,4 +32,5 @@
   </script>
 </body>
 </html>
+
 
